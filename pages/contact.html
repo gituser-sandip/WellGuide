@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - WellGuide</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="nav">
+                <a href="../index.html" class="logo"><img src="../images/logo.png" alt="logo" width="150px"></a>
+
+                <!-- Hamburger Menu Button -->
+                <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle navigation menu">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+
+                <!-- Navigation Links -->
+                <nav class="nav-links" id="navLinks">
+                    <a href="stay-active.html" class="nav-link">Stay Active</a>
+                    <a href="eat-smart.html" class="nav-link">Eat Smart</a>
+                    <a href="stay-well.html" class="nav-link">Stay Well</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </nav>
+            </div>
+        </div>
+        <!-- Overlay for mobile menu -->
+        <div class="nav-overlay" id="navOverlay"></div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero page-hero-green">
+        <div class="container">
+            <h1 class="page-hero-title">Get In Touch</h1>
+            <p class="page-hero-text">Have questions, feedback, or suggestions? We'd love to hear from you.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <h2 class="contact-form-title">Send Us a Message</h2>
+                    <p class="contact-form-subtitle">Fill out the form below and we'll get back to you within 48 hours.
+                    </p>
+
+                    <form class="contact-form" id="contactForm">
+                        <!-- Name Fields -->
+                        <div class="form-row">
+                            <div class="form-group form-group-half">
+                                <label for="firstName" class="form-label">First Name *</label>
+                                <input type="text" id="firstName" class="form-input" placeholder="Enter your first name"
+                                    required>
+                            </div>
+                            <div class="form-group form-group-half">
+                                <label for="lastName" class="form-label">Last Name *</label>
+                                <input type="text" id="lastName" class="form-input" placeholder="Enter your last name"
+                                    required>
+                            </div>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address *</label>
+                            <input type="email" id="email" class="form-input" placeholder="your.email@university.edu"
+                                required>
+                        </div>
+
+                        <!-- University -->
+                        <div class="form-group">
+                            <label for="university" class="form-label">University / College</label>
+                            <input type="text" id="university" class="form-input" placeholder="Where do you study?">
+                        </div>
+
+                        <!-- Topic Dropdown -->
+                        <div class="form-group">
+                            <label for="topic" class="form-label">Topic *</label>
+                            <select id="topic" class="form-input form-select" required>
+                                <option value="" disabled selected>Select a topic</option>
+                                <option value="exercise">Exercise & Fitness</option>
+                                <option value="nutrition">Nutrition & Recipes</option>
+                                <option value="mental-health">Mental Health & Wellness</option>
+                                <option value="suggestion">Suggestion for Improvement</option>
+                                <option value="bug">Report a Problem</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <!-- Message -->
+                        <div class="form-group">
+                            <label for="message" class="form-label">Your Message *</label>
+                            <textarea id="message" class="form-input form-textarea" rows="5"
+                                placeholder="Tell us what's on your mind..." required></textarea>
+                        </div>
+
+                        <!-- Checkbox -->
+                        <div class="form-group form-checkbox-group">
+                            <input type="checkbox" id="subscribe" class="form-checkbox">
+                            <label for="subscribe" class="form-checkbox-label">Subscribe to our newsletter for weekly
+                                wellness tips</label>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button type="submit" class="form-submit-btn" id="submitBtn">Send Message</button>
+                        <p class="form-note">We respect your privacy. Your information will never be shared.</p>
+                    </form>
+                </div>
+
+                <!-- Contact Info Sidebar -->
+                <div class="contact-info-wrapper">
+                    <h2 class="contact-info-title">Other Ways to Reach Us</h2>
+
+                    <!-- Email Info -->
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">✉️</div>
+                        <div class="contact-info-content">
+                            <h4 class="contact-info-label">Email</h4>
+                            <p class="contact-info-value">hello@wellguide.com</p>
+                            <p class="contact-info-value">support@wellguide.com</p>
+                        </div>
+                    </div>
+
+                    <!-- Social Media -->
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">💬</div>
+                        <div class="contact-info-content">
+                            <h4 class="contact-info-label">Social Media</h4>
+                            <p class="contact-info-value">Instagram: @wellguide</p>
+                            <p class="contact-info-value">Facebook: /WellGuide</p>
+                        </div>
+                    </div>
+
+                    <!-- Response Time -->
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">🕐</div>
+                        <div class="contact-info-content">
+                            <h4 class="contact-info-label">Response Time</h4>
+                            <p class="contact-info-value">We typically respond within 24-48 hours during weekdays.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Quick Link -->
+                    <div class="contact-faq-box">
+                        <h3 class="faq-box-title">Looking for quick answers?</h3>
+                        <p class="faq-box-text">Check our resources pages for exercise guides, recipes, and wellness
+                            tips available 24/7.</p>
+                        <div class="faq-box-links">
+                            <a href="stay-active.html" class="faq-box-link">Stay Active →</a>
+                            <a href="eat-smart.html" class="faq-box-link">Eat Smart →</a>
+                            <a href="stay-well.html" class="faq-box-link">Stay Well →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Campus Representative Section -->
+    <section class="campus-rep">
+        <div class="container">
+            <div class="campus-rep-card">
+                <div class="campus-rep-text">
+                    <h2 class="campus-rep-title">Become a Campus Representative</h2>
+                    <p class="campus-rep-desc">Passionate about student wellness? Help us bring WellGuide to your
+                        campus. As a rep, you'll organize events, share resources, and help fellow students live
+                        healthier lives.</p>
+                    <a href="mailto:rep@wellguide.com" class="campus-rep-btn">Apply to Be a Rep</a>
+                </div>
+                <div class="campus-rep-icon">
+                    <span class="campus-rep-emoji">🌟</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h4 class="footer-logo">WellGuide</h4>
+                    <p class="footer-tagline">Your companion for balanced student living.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#" class="footer-link">Privacy Policy</a>
+                    <a href="#" class="footer-link">Accessibility</a>
+                    <a href="#" class="footer-link">References</a>
+                </div>
+                <div class="footer-social">
+                    <span class="social-label">Follow Us:</span>
+                    <a href="#" class="social-link">Instagram</a>
+                    <a href="#" class="social-link">Facebook</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+
+</html>

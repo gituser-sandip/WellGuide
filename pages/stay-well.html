@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stay Well - WellGuide</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="nav">
+                <a href="../index.html" class="logo"><img src="../images/logo.png" alt="logo" width="150px"></a>
+
+                <!-- Hamburger Menu Button -->
+                <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle navigation menu">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+
+                <!-- Navigation Links -->
+                <nav class="nav-links" id="navLinks">
+                    <a href="stay-active.html" class="nav-link">Stay Active</a>
+                    <a href="eat-smart.html" class="nav-link">Eat Smart</a>
+                    <a href="stay-well.html" class="nav-link">Stay Well</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </nav>
+            </div>
+        </div>
+        <!-- Overlay for mobile menu -->
+        <div class="nav-overlay" id="navOverlay"></div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero page-hero-blue">
+        <div class="container">
+            <h1 class="page-hero-title">Prioritize Your Mind</h1>
+            <p class="page-hero-text">University life can be overwhelming. Take a moment to pause, breathe, and reset
+                with tools designed for your mental well-being.</p>
+            <div class="mental-tabs">
+                <span class="mental-tab active">Breathing</span>
+                <span class="mental-tab">Stress Relief</span>
+                <span class="mental-tab">Support</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Breathing Exercise Section -->
+    <section class="breathing">
+        <div class="container">
+            <h2 class="section-title">Take a Breath</h2>
+            <p class="section-subtitle">Follow the circle. Breathe in as it expands, hold, and breathe out as it
+                shrinks.</p>
+
+            <!-- Breathing Animation Circle -->
+            <div class="breathing-circle-container">
+                <!-- Floating particles container -->
+                <div class="breathing-particles" id="breathingParticles"></div>
+
+                <!-- Circle wrapper with outer rings -->
+                <div class="breathing-circle-wrapper">
+                    <!-- Outer ring 1 -->
+                    <div class="breathing-outer-ring" id="outerRing1"></div>
+                    <!-- Outer ring 2 -->
+                    <div class="breathing-outer-ring-2" id="outerRing2"></div>
+
+                    <!-- Main breathing circle -->
+                    <div class="breathing-circle" id="breathingCircle">
+                        <span class="breathing-inner-dot" id="innerDot"></span>
+                        <span class="breathing-text" id="breathingText">Click to Start</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Phase indicator dots -->
+            <div class="breathing-phases" id="breathingPhases">
+                <span class="phase-dot" data-phase="0"></span>
+                <span class="phase-dot" data-phase="1"></span>
+                <span class="phase-dot" data-phase="2"></span>
+                <span class="phase-dot" data-phase="3"></span>
+            </div>
+
+            <!-- Countdown display -->
+            <p class="breathing-countdown" id="breathingCountdown"></p>
+
+            <!-- Click instruction -->
+            <p class="breathing-instruction" id="breathingInstruction">Click the circle to start</p>
+
+            <p class="breathing-technique">Box Breathing Technique: Inhale 4s • Hold 4s • Exhale 4s • Hold 4s</p>
+        </div>
+    </section>
+
+    <!-- Manage Exam Stress Section -->
+    <section class="stress-management">
+        <div class="container">
+            <h2 class="section-title">Manage Exam Stress</h2>
+
+            <div class="stress-row">
+                <!-- Pomodoro Method -->
+                <div class="stress-card card">
+                    <div class="stress-icon"><img src="../images/pomodo.png" alt="Pomodoro Method"></div>
+                    <h3 class="stress-title">The Pomodoro Method</h3>
+                    <p class="stress-text">Don't burn out. Study for 25 minutes, then take a 5-minute break. After 4
+                        cycles, take a longer break.</p>
+                </div>
+
+                <!-- Worry Journaling -->
+                <div class="stress-card card">
+                    <div class="stress-icon"><img src="../images/jornaling.png" alt="Worry Journaling"></div>
+                    <h3 class="stress-title">Worry Journaling</h3>
+                    <p class="stress-text">Feeling anxious? Write it down. Getting thoughts out of your head and onto
+                        paper can reduce their power.</p>
+                </div>
+
+                <!-- Digital Detox -->
+                <div class="stress-card card">
+                    <div class="stress-icon"><img src="../images/digitaldetox.png" alt="Digital Detox"></div>
+                    <h3 class="stress-title">Digital Detox</h3>
+                    <p class="stress-text">Social media can increase anxiety. Try turning off notifications 1 hour
+                        before sleep to improve rest.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support Section -->
+    <section class="support">
+        <div class="container">
+            <h2 class="section-title">You Are Not Alone</h2>
+
+            <div class="support-row">
+                <!-- Campus Counseling -->
+                <div class="support-card card">
+                    <div class="support-icon">🏫</div>
+                    <h3 class="support-title">Campus Counseling</h3>
+                    <p class="support-text">Most universities offer free, confidential counseling services.</p>
+                    <button id="start" class="start-button">Start</button>
+                </div>
+
+                <!-- Peer Support -->
+                <div class="support-card card">
+                    <div class="support-icon">🤝</div>
+                    <h3 class="support-title">Peer Support</h3>
+                    <p class="support-text">Connect with student groups focused on wellness and mindfulness.</p>
+                    <button id="start" class="start-button">Start</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h4 class="footer-logo">WellGuide</h4>
+                    <p class="footer-tagline">Your companion for balanced student living.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#" class="footer-link">Privacy Policy</a>
+                    <a href="#" class="footer-link">Accessibility</a>
+                    <a href="#" class="footer-link">References</a>
+                </div>
+                <div class="footer-social">
+                    <span class="social-label">Follow Us:</span>
+                    <a href="#" class="social-link">Instagram</a>
+                    <a href="#" class="social-link">Facebook</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+
+</html>
